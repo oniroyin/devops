@@ -1,2 +1,3 @@
 just created a new documentation
-learning how to clone, add commit and ush
+learning how to clone, add commit and push
+Trying to edit this file 
